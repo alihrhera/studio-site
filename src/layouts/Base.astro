@@ -46,10 +46,9 @@ const abs = (l: Locale) => (Astro.site ? new URL(url(rest, l), Astro.site).href 
     <header class="nav" id="nav">
       <a class="nav-mark" href={url('', locale)} aria-label={t.nav.home}><Wordmark /></a>
       <nav class="nav-links" aria-label={t.nav.main}>
-        <a href={url('work/', locale)} aria-current={Astro.url.pathname.startsWith(url('work', locale)) ? 'page' : undefined}>{t.nav.work}</a>
-        <a href={url('#layers', locale)}>{t.nav.cover}</a>
         <a href={url('#pricing', locale)}>{t.nav.pricing}</a>
-        <a href={url('#team', locale)}>{t.nav.team}</a>
+        <a href={url('work/', locale)} aria-current={Astro.url.pathname.startsWith(url('work', locale)) ? 'page' : undefined}>{t.nav.work}</a>
+        <a href={url('#faq', locale)}>{t.footer.questions}</a>
       </nav>
       <a class="nav-lang" href={url(rest, other)} lang={other} hreflang={other}>{t.switchTo}</a>
       <a class="btn" href={bookHref(locale, url('#audit', locale))} {...bookAttrs}>{t.nav.cta}</a>

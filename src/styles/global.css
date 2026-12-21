@@ -56,6 +56,7 @@ a { color: inherit; }
 .hero-title { grid-column: 1 / span 7; grid-row: 1; }
 .hero-body { display: contents; }
 .hero-copy { grid-column: 1 / span 5; grid-row: 2; display: grid; gap: 24px; justify-items: start; align-self: end; }
+.hero-price { max-inline-size: 46ch; }
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; }
 .picker { inline-size: 100%; display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; margin-block-start: 8px; }
 .picker button {
@@ -220,7 +221,7 @@ a { color: inherit; }
 @media (max-width: 900px) {
   .nav-links { gap: 0; }
   .nav-links a:not(:first-child) { display: none; }
-  .nav .btn { margin-inline-start: 0; padding-inline: 16px; min-block-size: 44px; }
+  .nav .btn { margin-inline-start: 0; padding-inline: 16px; min-block-size: 44px; white-space: nowrap; }
   .work-row-name, .work-row-part, .work-row-go { grid-column: 1 / -1; justify-self: start; }
   .work-row-part { margin-block-start: -4px; }
   .hero { padding-block-start: 88px; }
@@ -244,6 +245,9 @@ a { color: inherit; }
   .facts div { grid-template-columns: 6rem 1fr; }
   .band { row-gap: 12px; padding-block: 32px; }
 }
+
+/* Small phones: logo, language and the call button only; the links stay in the footer. */
+@media (max-width: 480px) { .nav { gap: 12px; } .nav-links { display: none; } }
 
 /* Arabic: joined letters must not be tracked, and the tall script needs more line height. */
 html[dir='rtl'] { --step-display: clamp(2.5rem, 0.5rem + 6.4vw, 6.5rem); --step-head: clamp(2rem, 1rem + 4.2vw, 5rem); }

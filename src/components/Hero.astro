@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import { layers, shownName, sorted, url } from '../data/layers';
 import { ui, type Locale } from '../i18n';
 import { bookAttrs, bookHref } from '../data/booking';
+import { entryPrice, usd } from '../data/pricing';
 
 const { locale } = Astro.props as { locale: Locale };
 const t = ui[locale];
@@ -19,6 +20,7 @@ const forLayer = (id: string) => projects.filter((p) => p.data.layers.includes(i
         <a class="btn btn--accent" href={bookHref(locale, `mailto:info@pollenbyte.com?subject=${encodeURIComponent(t.audit.subject)}`)} {...bookAttrs}>{t.hero.cta}</a>
         <a class="link" href={url('work/', locale)}>{t.hero.see}</a>
       </div>
+      <p class="hero-price reveal"><strong>{t.hero.priceFrom} <bdi dir="ltr">{usd(entryPrice)}</bdi>.</strong> {t.hero.priceNote}</p>
       <ul class="picker reveal" aria-label={t.hero.pickerAria}>
         {layers.map((l) => (
           <li style={`--c:${l.color}`}>
