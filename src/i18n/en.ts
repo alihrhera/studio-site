@@ -37,10 +37,12 @@ export const en = {
       govo: ['Installed the system and ran the launch', 'Fixed payment flows', 'Full app optimisation'],
       hadreen: ['Installed the system and ran the launch', 'Fixed payment flows', 'Full app optimisation'],
       taxigo: ['Fixes and improvements', 'Getting the app running', 'Better performance', 'A smoother user experience'],
+      tem2: ['One-page company site: services, portfolio, video, about, skills, testimonials, pricing and contact', 'Responsive layout', 'Hand-written HTML and CSS'],
+      tem3: ['Store page for phones, watches, earbuds and accessories', 'Mega menu, product gallery, features and testimonials', 'Responsive layout', 'Hand-written HTML and CSS'],
     } as Record<string, string[]>,
   },
   case: {
-    title: (n: string) => `${n}: case study`, back: 'All work', period: 'Period', done: 'What we did', view: 'View the project', play: 'View on Google Play', problem: 'The problem', built: 'What we built', result: 'The result', next: 'Next:',
+    title: (n: string) => `${n}: case study`, back: 'All work', period: 'Period', done: 'What we did', view: 'View the project', play: 'View on Google Play', preview: 'Live preview', problem: 'The problem', built: 'What we built', result: 'The result', next: 'Next:',
     sample: (l: string) => `Sample ${l} screen`, sampleFrom: (n: string) => `Sample screen from ${n}`, sampleLayerFrom: (l: string, n: string) => `Sample ${l} screen from ${n}`,
   },
   layersSection: { head: 'Three layers. One product. One squad.', shipped: 'Shipped in: ' },
