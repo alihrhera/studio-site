@@ -24,6 +24,16 @@ shots:
     kind: phone
     width: 720
     height: 1536
+  - src: "/work/abo-gana-cashier.webp"
+    alt: "The cashier screen: barcode field, retail or plumber price, and cash, credit or transfer"
+    kind: phone
+    width: 610
+    height: 1301
+  - src: "/work/abo-gana-scanner.webp"
+    alt: "The cashier scanning a barcode with the phone camera"
+    kind: phone
+    width: 610
+    height: 1301
 problem: A plumbing supplies shop sells thousands of items by piece and by meter, at two price levels, partly on credit, from a counter with no reliable connection.
 solution: A staff app that works as the cashier and the stock tool, with barcode scanning, price check, quotations and receipt printing. It keeps selling offline and syncs to one backend and an admin panel.
 done:
@@ -46,7 +56,7 @@ ar:
     - "أرصدة العملاء الآجلة مع تحصيل الدفعات وإيصالاتها."
     - "يعمل بدون إنترنت: المبيعات والمرتجعات وعروض الأسعار تنتظر على الموبايل وتتزامن بدون تكرار."
     - "صلاحيات وأدوار على الـ API، وصفحة في لوحة التحكم لمراجعة المبيعات التي تمت بدون إنترنت."
-  alts: ["شاشة الأقسام في تطبيق موظفي المحل", "منتجات قسم مع أسعارها ومخزونها", "صفحة منتج بسعر الصنايعي والمخزون والتوفر"]
+  alts: ["شاشة الأقسام في تطبيق موظفي المحل", "منتجات قسم مع أسعارها ومخزونها", "صفحة منتج بسعر الصنايعي والمخزون والتوفر", "شاشة الكاشير: خانة الباركود، سعر قطاعي أو صنايعي، وكاش أو آجل أو تحويل", "الكاشير يقرأ باركود بكاميرا الموبايل"]
 fragment:
   kind: pos
   title: New sale
