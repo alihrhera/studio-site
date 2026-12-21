@@ -1,0 +1,84 @@
+/* ----------------------------small--------------------- */
+@media (min-width: 768px){
+    .cont{
+        width: 750px;
+    }
+    .langing .text h1{
+        font-size: 40px;
+    }
+    .langing .text p{
+        font-size: 25px;
+    }
+}
+/* ------------------------------------------------------- */
+@media (max-width: 767px){
+       /* header  */
+    .header ul {
+        margin: auto;
+    }
+        .header img{
+        height: 100px;
+         margin: auto;
+         margin-top: 20px;
+         margin-bottom: 20px;
+    }
+    /* langing--------------------------------- */
+    .langing .text{
+        top: 30%;
+        left: 50px;
+        color: #222;
+    }
+    .langing .text h1{
+        font-weight: normal;
+        font-size: 30px;
+    }
+    .langing .text p{
+        font-size: 15px;
+        text-align: center;
+    }
+    .langing .left{
+        font-size: 30px;
+    }
+    .langing .right{
+        font-size: 30px;
+    }
+    .header .mega{
+        gap: 10;
+        padding: 5px;
+    }
+    }
+/* -------------------------medium------------------------- */
+@media(min-width: 992px){
+    .cont{
+        width: 970px;
+    }
+    .langing .text h1{
+        font-size: 50px;
+    }
+    .langing .text p{
+        font-size: 30px;
+    }
+
+}
+/* ------------------------- */
+@media(max-width: 991px){
+    .header .mega img {
+        display: none;
+    }
+    .Our-skills .cont img{
+    display: none;
+    } 
+    .Discount .image{
+        flex-basis: 100%;
+        text-align: center;
+    } 
+    .Discount .form{
+        flex-basis: 100%;
+    }
+}
+/* -----------------larg----------------------------------- */
+@media(min-width: 1200px){
+    .cont{
+        width: 1170px;
+    }
+}
