@@ -206,7 +206,7 @@ ul{
     padding-bottom: 60px;
     height: 600px;
     position: relative;
-    background-image: url(../img/4.jpg);
+    background-image: url(../img/s8.jpg);
     background-size: cover;
     display: flex;
     align-items: center;
@@ -284,6 +284,7 @@ text-align: center;
 }
 .portfolio .shuffle{
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
 }
 .portfolio .shuffle li{
@@ -419,7 +420,7 @@ text-align: center;
     padding-top: 60px;
     padding-bottom: 60px;
     text-align: center;
-    background-image: url(../img/1.png);
+    background-image: url(../img/s6.jpg);
     background-size: cover;
     position: relative;
 }
@@ -503,7 +504,7 @@ text-align: center;
 }
 .our-skills .Testimonials ul{
     display: flex;
-    transform: translatex(50%);
+    justify-content: center;
     margin-bottom: 50px;
 }
 .our-skills .Testimonials ul li{
@@ -805,7 +806,7 @@ text-align: center;
 /* start footer--------------------------------------------- */
 .foooter{
     padding: 60px 0 60px 0;
-    background-image: url(../img/4.jpg);
+    background-image: url(../img/s7.jpg);
     background-size: cover;
     position: relative;
     color: white;
