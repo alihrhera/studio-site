@@ -14,6 +14,16 @@ shots:
     kind: wide
     width: 1440
     height: 900
+  - src: "/work/meshwary-dashboard.webp"
+    alt: "The admin dashboard with monthly revenue, booking growth and key numbers"
+    kind: wide
+    width: 1440
+    height: 900
+  - src: "/work/meshwary-bookings.webp"
+    alt: "The bookings list with car, dates, total and status"
+    kind: wide
+    width: 1440
+    height: 900
   - src: "/work/meshwary-cars.webp"
     alt: "The admin queue of new car listings waiting for approval"
     kind: wide
@@ -32,7 +42,7 @@ ar:
   role: "واجهة API ولوحة إدارة"
   problem: "حجز سيارة من مالكها يتضمن التحقق من الهوية والمدفوعات والتحويلات، ويجب أن تبقى كلها متسقة."
   solution: "واجهة API معيارية للسيارات والحجوزات والهوية والمدفوعات والمحافظ والتحويلات، ولوحة إدارة لاعتماد الهويات وإدارة المستخدمين."
-  alts: ["الصفحة الرئيسية لمشواري مع البحث عن سيارة بالمدينة والتاريخ", "قائمة السيارات الجديدة التي تنتظر الاعتماد في لوحة الإدارة", "إدارة المستخدمين في لوحة الإدارة مع حالة التوثيق"]
+  alts: ["الصفحة الرئيسية لمشواري مع البحث عن سيارة بالمدينة والتاريخ", "لوحة الإدارة مع الإيرادات الشهرية ونمو الحجوزات والأرقام الأساسية", "قائمة الحجوزات مع السيارة والتواريخ والإجمالي والحالة", "قائمة السيارات الجديدة التي تنتظر الاعتماد في لوحة الإدارة", "إدارة المستخدمين في لوحة الإدارة مع حالة التوثيق"]
 fragment:
   kind: dashboard
   title: Bookings
