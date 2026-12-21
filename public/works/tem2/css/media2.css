@@ -1,0 +1,119 @@
+/* small  */
+@media (min-width :768px){
+ .cont{
+    width: 750px;
+ }
+ .header nav i {
+  display: none;
+ }
+ .services .serv-cont{
+  display: grid;
+  grid-template-columns: repeat(auto-fill , minmax(450px , 1fr));
+  grid-column-gap: 40px;
+  grid-row-gap: 60px;
+ }
+ .portfolio  .img-cont .img-box{
+  flex-basis: 50%;
+}
+.stat .box{
+  flex-basis: 50%;
+}
+
+}
+@media (max-width :768px){
+  .header nav ul{
+    display: none;
+  }
+  .landing .text ,
+  .landing .cont {
+    width: 100%;
+  }
+  .header .cont .form i {
+    padding-right: 10px;
+  }
+  .header nav .bmenu{
+    margin-bottom: 30px;
+}
+.header nav ul li a {
+  padding: 15px 10px;
+}
+.services .serv-cont .box{
+  flex-direction: column;
+  text-align: center;
+  margin-bottom: 30px;
+}
+.services .serv-cont .box i{
+  margin: 10px 0 15px 0 ;
+}
+.design .photo{
+  display: none;
+}
+.design .text{
+  width: 100%;
+}
+.portfolio  .img-cont .img-box{
+  flex-basis: 100%;
+}
+.about img{
+  max-width: 50%;
+}
+.stat .box{
+  flex-basis: 100%;
+}
+.stat .box i ,.stat .box p , .stat .box .number{
+  font-size: 30px;
+}
+.our-skills .cont .content{
+  flex-direction: column;
+  text-align: center;
+}
+.our-skills .cont .content img{
+  margin-right: 0 auto 20px ;
+}
+.contact-us .content{
+  flex-direction: column;
+}
+.contact-us .content .info{
+  order: -1;
+  text-align: center;
+}
+.contact-us .content .info address{
+  margin-bottom: 30px;
+}
+}
+/* ---------------------------------------------------------------- */
+/* midum */
+@media (min-width :992px){
+  .cont{
+    width: 970px;
+  }
+  .portfolio  .img-cont .img-box{
+    flex-basis: 33%;
+  }
+  .stat .box{
+    flex-basis: 25%;
+  }
+  .our-skills .cont > div{
+    flex-basis: 45%;
+  }
+}
+@media (max-width :992px){
+  .sub .cont{
+    flex-direction: column;
+  }
+  .sub p{
+    margin: 30px 0 0 ;
+    text-align: center;
+  }
+}
+/* ---------------------------------------------------------------------- */
+/* larg  */
+@media (min-width :1200px){
+ .cont {
+    width: 1170px;
+ }
+ .portfolio  .img-cont .img-box{
+  flex-basis: 25%;
+}
+}
+/* --------------------------------------------------------------------- */
