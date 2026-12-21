@@ -56,6 +56,8 @@ const shots = shotsFor(p, locale);
       <div class="case-screens">
         <Screen {...p.data.fragment} label={t.case.sampleFrom(name)} />
         {p.data.layers.map((id) => {
+          // A phone fragment already is the product's mobile screen: no generic one next to it.
+          if (id === 'mobile' && p.data.fragment.kind === 'phone') return null;
           const l = layers.find((x) => x.id === id)!;
           return <Screen kind={l.kind} title={l.label} rows={samples[id]} label={t.case.sampleLayerFrom(layerLabel(id, locale), name)} />;
         })}

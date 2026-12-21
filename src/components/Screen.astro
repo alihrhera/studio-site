@@ -1,8 +1,8 @@
 ---
 // A flat interface fragment rebuilt in HTML. Sample labels only, never real data.
 // Always English and left-to-right: it is a picture of an app, like the screenshots.
-interface Props { kind: 'phone' | 'dashboard' | 'pos'; title: string; rows: [string, string][]; label: string }
-const { kind, title, rows, label } = Astro.props;
+interface Props { kind: 'phone' | 'dashboard' | 'pos'; title: string; rows: [string, string][]; label: string; nav?: string[] }
+const { kind, title, rows, label, nav = ['Home', 'Activity', 'More'] } = Astro.props;
 ---
 <figure class={`frag frag--${kind} reveal`} data-ui dir="ltr" role="img" aria-label={label}>
   <div class="frag-bar"><span>{title}</span><span class="frag-dot"></span></div>
@@ -12,5 +12,5 @@ const { kind, title, rows, label } = Astro.props;
     ))}
   </ul>
   {kind === 'pos' && <div class="frag-total"><span>Pay</span><span>Cash or card</span></div>}
-  {kind === 'phone' && <div class="frag-nav"><span>Today</span><span>Patients</span><span>More</span></div>}
+  {kind === 'phone' && <div class="frag-nav">{nav.map((n) => <span>{n}</span>)}</div>}
 </figure>

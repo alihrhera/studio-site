@@ -56,4 +56,5 @@ fragment:
     - ["Doctor", "Consultation"]
     - ["Lab", "Sample pickup"]
     - ["Request", "Sent"]
+  nav: ["Services", "My visits", "Account"]
 ---

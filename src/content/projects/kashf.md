@@ -34,4 +34,5 @@ fragment:
     - ["10:15", "Follow-up visit"]
     - ["11:00", "New patient"]
     - ["11:45", "Prescription renewal"]
+  nav: ["Today", "Patients", "More"]
 ---

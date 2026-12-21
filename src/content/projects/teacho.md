@@ -25,4 +25,5 @@ fragment:
     - ["Lesson 4", "Decimals"]
     - ["Quiz", "Not started"]
     - ["Lesson 5", "Locked"]
+  nav: ["Courses", "Quizzes", "Profile"]
 ---

@@ -39,6 +39,8 @@ const projects = defineCollection({
       kind: z.enum(['phone', 'dashboard', 'pos']),
       title: z.string(),
       rows: z.array(z.tuple([z.string(), z.string()])).min(3),
+      // The product's phone tab bar, used on its phone screens. Omitted: neutral tabs.
+      nav: z.tuple([z.string(), z.string(), z.string()]).optional(),
     }),
   }),
 });
