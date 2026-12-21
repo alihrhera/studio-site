@@ -24,7 +24,7 @@ shots:
     kind: wide
     width: 1440
     height: 900
-  - src: "/work/meshwary-cars.webp"
+  - src: "/work/meshwary-car-approvals.webp"
     alt: "The admin queue of new car listings waiting for approval"
     kind: wide
     width: 1440
