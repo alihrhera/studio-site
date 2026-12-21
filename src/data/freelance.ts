@@ -5,6 +5,6 @@ export const freelance: { id: string; name: string; color: string; link?: string
   { id: 'govo', name: 'Govo', color: '#e9d9a1', link: 'https://www.govoksa.com/' },
   { id: 'hadreen', name: 'Hadreen', color: '#bcc4e4', link: 'https://hadreenksa.com/' },
   { id: 'taxigo', name: 'Taxigo', color: '#e8b695' },
-  { id: 'tem2', name: 'Creative Agency', color: '#a6cdd3', link: 'works/tem2/' },
+  { id: 'tem2', name: 'Drivewell Motors', color: '#a6cdd3', link: 'works/tem2/' },
   { id: 'tem3', name: 'Mi Store', color: '#d9c6a3', link: 'works/tem3/' },
 ];

@@ -37,7 +37,7 @@ export const en = {
       govo: ['Installed the system and ran the launch', 'Fixed payment flows', 'Full app optimisation'],
       hadreen: ['Installed the system and ran the launch', 'Fixed payment flows', 'Full app optimisation'],
       taxigo: ['Fixes and improvements', 'Getting the app running', 'Better performance', 'A smoother user experience'],
-      tem2: ['One-page company site: services, portfolio, video, about, skills, testimonials, pricing and contact', 'Responsive layout', 'Hand-written HTML and CSS'],
+      tem2: ['One-page car dealership site: services, car gallery by body type, video, about, stats, testimonials, service plans and contact', 'Responsive layout', 'Hand-written HTML and CSS'],
       tem3: ['Store page for phones, watches, earbuds and accessories', 'Mega menu, product gallery, features and testimonials', 'Responsive layout', 'Hand-written HTML and CSS'],
     } as Record<string, string[]>,
   },
