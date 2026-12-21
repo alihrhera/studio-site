@@ -25,4 +25,9 @@ fragment:
     - ["Identity check", "Waiting"]
     - ["Payout", "Paid"]
     - ["Car", "Listed"]
+screens:
+  api:
+    - ["GET", "/v1/cars"]
+    - ["POST", "/v1/bookings"]
+    - ["PATCH", "/v1/bookings/:id"]
 ---

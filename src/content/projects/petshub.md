@@ -25,4 +25,9 @@ fragment:
     - ["Advert", "Scheduled"]
     - ["Consultation", "Answered"]
     - ["Shop request", "Waiting"]
+screens:
+  api:
+    - ["GET", "/v1/shops"]
+    - ["POST", "/v1/consultations"]
+    - ["PATCH", "/v1/adverts/:id"]
 ---

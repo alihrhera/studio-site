@@ -26,4 +26,13 @@ fragment:
     - ["Quiz", "Not started"]
     - ["Lesson 5", "Locked"]
   nav: ["Courses", "Quizzes", "Profile"]
+screens:
+  api:
+    - ["GET", "/v1/courses"]
+    - ["POST", "/v1/enrollments"]
+    - ["PATCH", "/v1/quizzes/:id"]
+  dashboard:
+    - ["Lesson 5", "Draft"]
+    - ["Fractions quiz", "Published"]
+    - ["Class 3B", "28 students"]
 ---

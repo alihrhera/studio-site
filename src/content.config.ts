@@ -42,6 +42,12 @@ const projects = defineCollection({
       // The product's phone tab bar, used on its phone screens. Omitted: neutral tabs.
       nav: z.tuple([z.string(), z.string(), z.string()]).optional(),
     }),
+    // Sample rows for this product's layer screens on its case page. A layer left out shows the generic sample.
+    screens: z.object({
+      mobile: z.array(z.tuple([z.string(), z.string()])).min(3),
+      api: z.array(z.tuple([z.string(), z.string()])).min(3),
+      dashboard: z.array(z.tuple([z.string(), z.string()])).min(3),
+    }).partial().default({}),
   }),
 });
 
